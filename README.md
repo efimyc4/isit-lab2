@@ -141,6 +141,8 @@
 
 ## 4. Диаграмма сценариев использования (Use Case)
 
+![Диаграмма сценариев использования](diagrams/use-cases.png)
+
 Исходный файл: [`diagrams/use-cases.drawio`](diagrams/use-cases.drawio)
 
 **Описание диаграммы.** На диаграмме представлены три актёра и семь сценариев использования, заключённых в границу системы.
@@ -178,6 +180,8 @@
 | **Сервис уведомлений (Email)** | Отправка уведомлений пользователям: о назначенных занятиях, о превышении допустимого числа пропусков, о восстановлении пароля | Серверная часть (по SMTP) |
 
 ## 6. Диаграмма компонентов
+
+![Диаграмма компонентов](diagrams/architecture.png)
 
 Исходный файл: [`diagrams/architecture.drawio`](diagrams/architecture.drawio)
 
@@ -246,7 +250,9 @@ lab2/
 ├── README.md
 └── diagrams/
     ├── use-cases.drawio
-    └── architecture.drawio
+    ├── use-cases.png
+    ├── architecture.drawio
+    └── architecture.png
 ```
 
 ## Вывод
